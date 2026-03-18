@@ -29,7 +29,7 @@ jobs:
           cache: yarn
       - name: install dependencies
         run: yarn add ci
-      - uses: cloudposse/github-action-setup-atmos@v2
+      - uses: cloudposse/github-action-setup-atmos@v3
         with:
           install-wrapper: false
       - name: run unit tests
